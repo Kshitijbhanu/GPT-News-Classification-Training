@@ -24,7 +24,7 @@ The project also includes both a Streamlit web interface and a FastAPI backend f
 
 ## Project Structure
 ```text
-├── gpt.ipynb
+├──GPT_News_Classification_Training.ipynb
 ├── streamlit_app.py
 ├── fastapi_app.py
 ├── logger.py
